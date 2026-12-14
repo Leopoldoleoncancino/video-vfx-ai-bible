@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-13 03:43:24",
-  "since_date": "2026-12-06",
+  "generated_at_utc": "2026-12-14 03:02:40",
+  "since_date": "2026-12-07",
   "lookback_days": 7,
   "watchlist": [
     {
       "full_name": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
-      "stars": 121001,
-      "pushed_at": "2026-12-12",
+      "stars": 121095,
+      "pushed_at": "2026-12-13",
       "latest_release": "r187",
       "release_date": "2026-10-30",
       "license": "MIT"
@@ -15,7 +15,7 @@
     {
       "full_name": "OpenCut-app/OpenCut",
       "url": "https://github.com/OpenCut-app/OpenCut",
-      "stars": 100360,
+      "stars": 100411,
       "pushed_at": "2026-09-24",
       "latest_release": "v0.3.0",
       "release_date": "2026-04-15",
@@ -24,8 +24,8 @@
     {
       "full_name": "storytold/photocraft",
       "url": "https://github.com/storytold/photocraft",
-      "stars": 84289,
-      "pushed_at": "2026-12-13",
+      "stars": 84403,
+      "pushed_at": "2026-12-14",
       "latest_release": "v0.24.6",
       "release_date": "2026-12-10",
       "license": "Apache-2.0"
@@ -33,8 +33,8 @@
     {
       "full_name": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": 79172,
-      "pushed_at": "2026-12-12",
+      "stars": 79333,
+      "pushed_at": "2026-12-13",
       "latest_release": "v4.0.549",
       "release_date": "2026-12-07",
       "license": "NOASSERTION"
@@ -42,7 +42,7 @@
     {
       "full_name": "juliangarnier/anime",
       "url": "https://github.com/juliangarnier/anime",
-      "stars": 75684,
+      "stars": 75721,
       "pushed_at": "2026-12-08",
       "latest_release": "v5.0.0",
       "release_date": "2026-12-01",
@@ -51,7 +51,7 @@
     {
       "full_name": "mifi/lossless-cut",
       "url": "https://github.com/mifi/lossless-cut",
-      "stars": 47004,
+      "stars": 47048,
       "pushed_at": "2026-12-09",
       "latest_release": "v3.70.2",
       "release_date": "2026-10-28",
@@ -60,7 +60,7 @@
     {
       "full_name": "storytold/artcraft",
       "url": "https://github.com/storytold/artcraft",
-      "stars": 43581,
+      "stars": 43644,
       "pushed_at": "2026-12-12",
       "latest_release": "artcraft-v0.41.1",
       "release_date": "2026-11-07",
@@ -69,8 +69,8 @@
     {
       "full_name": "ahujasid/mcp-for-blender",
       "url": "https://github.com/ahujasid/mcp-for-blender",
-      "stars": 38617,
-      "pushed_at": "2026-12-08",
+      "stars": 38825,
+      "pushed_at": "2026-12-13",
       "latest_release": "-",
       "release_date": "-",
       "license": "GPL-3.0"
@@ -78,7 +78,7 @@
     {
       "full_name": "greensock/GSAP",
       "url": "https://github.com/greensock/GSAP",
-      "stars": 32180,
+      "stars": 32230,
       "pushed_at": "2026-11-04",
       "latest_release": "-",
       "release_date": "-",
@@ -87,7 +87,7 @@
     {
       "full_name": "resemble-ai/chatterbox",
       "url": "https://github.com/resemble-ai/chatterbox",
-      "stars": 28711,
+      "stars": 28743,
       "pushed_at": "2026-11-04",
       "latest_release": "v0.1.2",
       "release_date": "2025-06-13",
@@ -96,7 +96,7 @@
     {
       "full_name": "taichi-dev/taichi",
       "url": "https://github.com/taichi-dev/taichi",
-      "stars": 28500,
+      "stars": 28497,
       "pushed_at": "2026-10-05",
       "latest_release": "v1.7.4",
       "release_date": "2025-07-31",
@@ -105,7 +105,7 @@
     {
       "full_name": "m-bain/whisperX",
       "url": "https://github.com/m-bain/whisperX",
-      "stars": 26738,
+      "stars": 26777,
       "pushed_at": "2026-11-21",
       "latest_release": "v3.8.6",
       "release_date": "2026-05-25",
@@ -114,7 +114,7 @@
     {
       "full_name": "motion-canvas/motion-canvas",
       "url": "https://github.com/motion-canvas/motion-canvas",
-      "stars": 20920,
+      "stars": 20957,
       "pushed_at": "2026-07-02",
       "latest_release": "v3.17.2",
       "release_date": "2024-12-14",
@@ -123,43 +123,43 @@
     {
       "full_name": "storytold/filmcraft",
       "url": "https://github.com/storytold/filmcraft",
-      "stars": 19835,
-      "pushed_at": "2026-12-13",
+      "stars": 19880,
+      "pushed_at": "2026-12-14",
       "latest_release": "v0.21.1",
       "release_date": "2026-12-07",
       "license": "Apache-2.0"
     },
     {
-      "full_name": "KlingAIResearch/LivePortrait",
-      "url": "https://github.com/KlingAIResearch/LivePortrait",
-      "stars": 19747,
-      "pushed_at": "2026-06-01",
-      "latest_release": "-",
-      "release_date": "-",
-      "license": "NOASSERTION"
-    },
-    {
       "full_name": "Wan-Video/Wan2.2",
       "url": "https://github.com/Wan-Video/Wan2.2",
-      "stars": 19662,
+      "stars": 19801,
       "pushed_at": "2026-09-21",
       "latest_release": "-",
       "release_date": "-",
       "license": "Apache-2.0"
     },
     {
+      "full_name": "KlingAIResearch/LivePortrait",
+      "url": "https://github.com/KlingAIResearch/LivePortrait",
+      "stars": 19754,
+      "pushed_at": "2026-06-01",
+      "latest_release": "-",
+      "release_date": "-",
+      "license": "NOASSERTION"
+    },
+    {
       "full_name": "storytold/lightcraft",
       "url": "https://github.com/storytold/lightcraft",
-      "stars": 16944,
-      "pushed_at": "2026-12-13",
-      "latest_release": "v0.22.0",
-      "release_date": "2026-11-28",
+      "stars": 16975,
+      "pushed_at": "2026-12-14",
+      "latest_release": "v0.23.0",
+      "release_date": "2026-12-13",
       "license": "Apache-2.0"
     },
     {
       "full_name": "facebookresearch/vggt",
       "url": "https://github.com/facebookresearch/vggt",
-      "stars": 14759,
+      "stars": 14760,
       "pushed_at": "2026-05-19",
       "latest_release": "-",
       "release_date": "-",
@@ -168,7 +168,7 @@
     {
       "full_name": "colmap/colmap",
       "url": "https://github.com/colmap/colmap",
-      "stars": 13431,
+      "stars": 13436,
       "pushed_at": "2026-12-13",
       "latest_release": "4.2.1",
       "release_date": "2026-09-29",
@@ -177,7 +177,7 @@
     {
       "full_name": "deepbeepmeep/WanGP",
       "url": "https://github.com/deepbeepmeep/WanGP",
-      "stars": 13052,
+      "stars": 13092,
       "pushed_at": "2026-12-13",
       "latest_release": "manager-v0.1.22",
       "release_date": "2026-12-01",
@@ -195,7 +195,7 @@
     {
       "full_name": "Lightricks/LTX-2",
       "url": "https://github.com/Lightricks/LTX-2",
-      "stars": 10623,
+      "stars": 10632,
       "pushed_at": "2026-11-24",
       "latest_release": "v1.6.3",
       "release_date": "2026-11-24",
@@ -204,7 +204,7 @@
     {
       "full_name": "storytold/effectcraft",
       "url": "https://github.com/storytold/effectcraft",
-      "stars": 9808,
+      "stars": 9838,
       "pushed_at": "2026-12-13",
       "latest_release": "v0.26.0",
       "release_date": "2026-11-29",
@@ -222,7 +222,7 @@
     {
       "full_name": "ByteDance-Seed/Depth-Anything-3",
       "url": "https://github.com/ByteDance-Seed/Depth-Anything-3",
-      "stars": 6810,
+      "stars": 6812,
       "pushed_at": "2026-07-27",
       "latest_release": "-",
       "release_date": "-",
@@ -231,7 +231,7 @@
     {
       "full_name": "WyattBlue/auto-editor",
       "url": "https://github.com/WyattBlue/auto-editor",
-      "stars": 6411,
+      "stars": 6424,
       "pushed_at": "2026-12-13",
       "latest_release": "31.12.0",
       "release_date": "2026-12-07",
@@ -240,7 +240,7 @@
     {
       "full_name": "facebookresearch/co-tracker",
       "url": "https://github.com/facebookresearch/co-tracker",
-      "stars": 5228,
+      "stars": 5227,
       "pushed_at": "2026-03-03",
       "latest_release": "-",
       "release_date": "-",
@@ -249,8 +249,8 @@
     {
       "full_name": "storytold/soundcraft",
       "url": "https://github.com/storytold/soundcraft",
-      "stars": 4782,
-      "pushed_at": "2026-12-13",
+      "stars": 4795,
+      "pushed_at": "2026-12-14",
       "latest_release": "v0.21.0",
       "release_date": "2026-11-29",
       "license": "Apache-2.0"
@@ -258,16 +258,16 @@
     {
       "full_name": "samuelgursky/davinci-resolve-mcp",
       "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-      "stars": 4737,
-      "pushed_at": "2026-12-13",
-      "latest_release": "v5.14.55",
-      "release_date": "2026-12-13",
+      "stars": 4758,
+      "pushed_at": "2026-12-14",
+      "latest_release": "v7.1.0",
+      "release_date": "2026-12-14",
       "license": "MIT"
     },
     {
       "full_name": "Tencent-Hunyuan/HunyuanVideo-1.5",
       "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
-      "stars": 4634,
+      "stars": 4635,
       "pushed_at": "2026-04-10",
       "latest_release": "-",
       "release_date": "-",
@@ -276,7 +276,7 @@
     {
       "full_name": "city96/ComfyUI-GGUF",
       "url": "https://github.com/city96/ComfyUI-GGUF",
-      "stars": 4333,
+      "stars": 4337,
       "pushed_at": "2026-01-12",
       "latest_release": "-",
       "release_date": "-",
@@ -285,7 +285,7 @@
     {
       "full_name": "kijai/ComfyUI-KJNodes",
       "url": "https://github.com/kijai/ComfyUI-KJNodes",
-      "stars": 3533,
+      "stars": 3534,
       "pushed_at": "2026-12-09",
       "latest_release": "-",
       "release_date": "-",
@@ -294,7 +294,7 @@
     {
       "full_name": "microsoft/MoGe",
       "url": "https://github.com/microsoft/MoGe",
-      "stars": 3223,
+      "stars": 3229,
       "pushed_at": "2026-12-11",
       "latest_release": "-",
       "release_date": "-",
@@ -312,7 +312,7 @@
     {
       "full_name": "torinmb/mediapipe-touchdesigner",
       "url": "https://github.com/torinmb/mediapipe-touchdesigner",
-      "stars": 2955,
+      "stars": 2958,
       "pushed_at": "2026-11-06",
       "latest_release": "v0.6.1",
       "release_date": "2026-11-06",
@@ -321,7 +321,7 @@
     {
       "full_name": "Lightricks/LTX-Desktop",
       "url": "https://github.com/Lightricks/LTX-Desktop",
-      "stars": 2473,
+      "stars": 2493,
       "pushed_at": "2026-11-23",
       "latest_release": "v1.3.3",
       "release_date": "2026-11-23",
@@ -330,7 +330,7 @@
     {
       "full_name": "hkchengrex/MMAudio",
       "url": "https://github.com/hkchengrex/MMAudio",
-      "stars": 2396,
+      "stars": 2400,
       "pushed_at": "2026-02-23",
       "latest_release": "v0.1",
       "release_date": "2024-12-07",
@@ -339,7 +339,7 @@
     {
       "full_name": "yyfz/Pi3",
       "url": "https://github.com/yyfz/Pi3",
-      "stars": 2302,
+      "stars": 2301,
       "pushed_at": "2026-11-18",
       "latest_release": "-",
       "release_date": "-",
@@ -375,7 +375,7 @@
     {
       "full_name": "Off-World-Live/obs-spout2-plugin",
       "url": "https://github.com/Off-World-Live/obs-spout2-plugin",
-      "stars": 1157,
+      "stars": 1158,
       "pushed_at": "2026-10-29",
       "latest_release": "1.15.0",
       "release_date": "2026-10-29",
@@ -384,8 +384,8 @@
     {
       "full_name": "rive-app/rive-wasm",
       "url": "https://github.com/rive-app/rive-wasm",
-      "stars": 1064,
-      "pushed_at": "2026-12-12",
+      "stars": 1066,
+      "pushed_at": "2026-12-13",
       "latest_release": "2.59.0",
       "release_date": "2026-12-09",
       "license": "MIT"
@@ -393,7 +393,7 @@
     {
       "full_name": "hetpatel-11/Adobe_Premiere_Pro_MCP",
       "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
-      "stars": 1042,
+      "stars": 1047,
       "pushed_at": "2026-11-28",
       "latest_release": "v1.2.11",
       "release_date": "2026-10-24",
@@ -402,7 +402,7 @@
     {
       "full_name": "Dakkshin/after-effects-mcp",
       "url": "https://github.com/Dakkshin/after-effects-mcp",
-      "stars": 1013,
+      "stars": 1015,
       "pushed_at": "2026-04-01",
       "latest_release": "-",
       "release_date": "-",
@@ -420,7 +420,7 @@
     {
       "full_name": "IceClear/SeedVR2",
       "url": "https://github.com/IceClear/SeedVR2",
-      "stars": 964,
+      "stars": 965,
       "pushed_at": "2026-01-27",
       "latest_release": "-",
       "release_date": "-",
@@ -429,8 +429,8 @@
     {
       "full_name": "storytold/texturecraft",
       "url": "https://github.com/storytold/texturecraft",
-      "stars": 891,
-      "pushed_at": "2026-12-13",
+      "stars": 895,
+      "pushed_at": "2026-12-14",
       "latest_release": "v0.7.3",
       "release_date": "2026-12-10",
       "license": "Apache-2.0"
@@ -456,28 +456,28 @@
     {
       "full_name": "storytold/anicraft",
       "url": "https://github.com/storytold/anicraft",
-      "stars": 662,
+      "stars": 665,
       "pushed_at": "2026-12-12",
       "latest_release": "v0.3.0",
       "release_date": "2026-11-28",
       "license": "Apache-2.0"
     },
     {
-      "full_name": "8beeeaaat/touchdesigner-mcp",
-      "url": "https://github.com/8beeeaaat/touchdesigner-mcp",
-      "stars": 652,
-      "pushed_at": "2026-11-28",
-      "latest_release": "v2.3.0",
-      "release_date": "2026-11-28",
+      "full_name": "leancoderkavy/premiere-pro-mcp",
+      "url": "https://github.com/leancoderkavy/premiere-pro-mcp",
+      "stars": 656,
+      "pushed_at": "2026-12-13",
+      "latest_release": "v1.33.0",
+      "release_date": "2026-12-06",
       "license": "MIT"
     },
     {
-      "full_name": "leancoderkavy/premiere-pro-mcp",
-      "url": "https://github.com/leancoderkavy/premiere-pro-mcp",
-      "stars": 651,
-      "pushed_at": "2026-12-11",
-      "latest_release": "v1.33.0",
-      "release_date": "2026-12-06",
+      "full_name": "8beeeaaat/touchdesigner-mcp",
+      "url": "https://github.com/8beeeaaat/touchdesigner-mcp",
+      "stars": 653,
+      "pushed_at": "2026-11-28",
+      "latest_release": "v2.3.0",
+      "release_date": "2026-11-28",
       "license": "MIT"
     },
     {
@@ -492,8 +492,8 @@
     {
       "full_name": "storytold/materialcraft",
       "url": "https://github.com/storytold/materialcraft",
-      "stars": 552,
-      "pushed_at": "2026-12-13",
+      "stars": 558,
+      "pushed_at": "2026-12-14",
       "latest_release": "v0.5.0",
       "release_date": "2026-12-07",
       "license": "Apache-2.0"
@@ -519,7 +519,7 @@
     {
       "full_name": "Comfy-Org/comfy-mcp",
       "url": "https://github.com/Comfy-Org/comfy-mcp",
-      "stars": 402,
+      "stars": 406,
       "pushed_at": "2026-12-12",
       "latest_release": "v0.12.0",
       "release_date": "2026-12-12",
@@ -528,7 +528,7 @@
     {
       "full_name": "OpenImagingLab/FlashVSR_Plus",
       "url": "https://github.com/OpenImagingLab/FlashVSR_Plus",
-      "stars": 277,
+      "stars": 278,
       "pushed_at": "2026-11-17",
       "latest_release": "-",
       "release_date": "-",
@@ -537,7 +537,7 @@
     {
       "full_name": "Binyr/NormalCrafter",
       "url": "https://github.com/Binyr/NormalCrafter",
-      "stars": 269,
+      "stars": 270,
       "pushed_at": "2025-07-10",
       "latest_release": "-",
       "release_date": "-",
@@ -551,6 +551,15 @@
       "latest_release": "v4.0.2",
       "release_date": "2026-11-25",
       "license": "Apache-2.0"
+    },
+    {
+      "full_name": "kumoproductions/mcp-aftereffects",
+      "url": "https://github.com/kumoproductions/mcp-aftereffects",
+      "stars": 226,
+      "pushed_at": "2026-10-23",
+      "latest_release": "v0.3.2",
+      "release_date": "2026-10-16",
+      "license": "MIT"
     },
     {
       "full_name": "dylanroscover/Embody",
@@ -571,18 +580,9 @@
       "license": "Custom"
     },
     {
-      "full_name": "kumoproductions/mcp-aftereffects",
-      "url": "https://github.com/kumoproductions/mcp-aftereffects",
-      "stars": 224,
-      "pushed_at": "2026-10-23",
-      "latest_release": "v0.3.2",
-      "release_date": "2026-10-16",
-      "license": "MIT"
-    },
-    {
       "full_name": "royshil/obs-mcp",
       "url": "https://github.com/royshil/obs-mcp",
-      "stars": 184,
+      "stars": 185,
       "pushed_at": "2025-08-26",
       "latest_release": "-",
       "release_date": "-",
@@ -600,7 +600,7 @@
     {
       "full_name": "TouchDesigner/TDMCP",
       "url": "https://github.com/TouchDesigner/TDMCP",
-      "stars": 154,
+      "stars": 155,
       "pushed_at": "2026-12-11",
       "latest_release": "1.1.64",
       "release_date": "2026-12-11",
@@ -643,22 +643,22 @@
       "license": "MIT"
     },
     {
-      "full_name": "Code2Collapse/ComfyUI-CustomNodePacks",
-      "url": "https://github.com/Code2Collapse/ComfyUI-CustomNodePacks",
-      "stars": 59,
-      "pushed_at": "2026-12-11",
-      "latest_release": "v2.2.0",
-      "release_date": "2026-11-23",
-      "license": "Apache-2.0"
-    },
-    {
       "full_name": "kevinraymond/touchdesigner-effects",
       "url": "https://github.com/kevinraymond/touchdesigner-effects",
-      "stars": 59,
+      "stars": 60,
       "pushed_at": "2026-11-20",
       "latest_release": "v0.8.0",
       "release_date": "2026-11-20",
       "license": "MIT"
+    },
+    {
+      "full_name": "Code2Collapse/ComfyUI-CustomNodePacks",
+      "url": "https://github.com/Code2Collapse/ComfyUI-CustomNodePacks",
+      "stars": 59,
+      "pushed_at": "2026-12-14",
+      "latest_release": "v2.2.0",
+      "release_date": "2026-11-23",
+      "license": "Apache-2.0"
     },
     {
       "full_name": "fishfinger44/MatteDesk",
@@ -673,7 +673,7 @@
       "full_name": "forkni/cuda-link",
       "url": "https://github.com/forkni/cuda-link",
       "stars": 31,
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-14",
       "latest_release": "v2.3.2",
       "release_date": "2026-11-29",
       "license": "MIT"
@@ -772,94 +772,118 @@
   "topics": {
     "IA Video Local & ComfyUI": [
       {
-        "full_name": "shiguanggougouo/Time-CharStudio",
-        "url": "https://github.com/shiguanggougouo/Time-CharStudio",
-        "stars": 10,
-        "pushed_at": "2026-12-13",
-        "description": "Time CharStudio - a local-first ComfyUI reference workbench custom node",
-        "license": "NOASSERTION"
+        "full_name": "vavo/lora-pilot",
+        "url": "https://github.com/vavo/lora-pilot",
+        "stars": 94,
+        "pushed_at": "2026-12-14",
+        "description": "From dataset to trained LoRA to finished image or video. One browser workspace for your models, datasets, training, and generation. LoRA Pil",
+        "license": "MIT"
       },
       {
-        "full_name": "Z-L-D/comfyui-zld",
-        "url": "https://github.com/Z-L-D/comfyui-zld",
-        "stars": 14,
-        "pushed_at": "2026-12-13",
-        "description": "Yet another collection of nodes for ComfyUI",
+        "full_name": "Code2Collapse/ComfyUI-CustomNodePacks",
+        "url": "https://github.com/Code2Collapse/ComfyUI-CustomNodePacks",
+        "stars": 59,
+        "pushed_at": "2026-12-14",
+        "description": "Experimental nodes! This is a production suite for ComfyUI — SAM2.1/SAM3 segmentation, alpha matting, inpaint crop/stitch, VFX tools (EXR I/",
         "license": "Apache-2.0"
       },
       {
-        "full_name": "Comfy-Org/ComfyUI_frontend",
-        "url": "https://github.com/Comfy-Org/ComfyUI_frontend",
-        "stars": 2157,
-        "pushed_at": "2026-12-13",
-        "description": "Official front-end implementation of ComfyUI",
+        "full_name": "jtydhr88/ComfyReel",
+        "url": "https://github.com/jtydhr88/ComfyReel",
+        "stars": 253,
+        "pushed_at": "2026-12-14",
+        "description": "ComfyReel: a professional-grade, open-source infinite canvas solution for creative work, built on ComfyUI",
+        "license": "MIT"
+      },
+      {
+        "full_name": "Comfy-Org/ComfyUI-Manager",
+        "url": "https://github.com/Comfy-Org/ComfyUI-Manager",
+        "stars": 17091,
+        "pushed_at": "2026-12-14",
+        "description": "ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, an",
         "license": "GPL-3.0"
       },
       {
-        "full_name": "lovelybbq/comfyui-custom-node-color",
-        "url": "https://github.com/lovelybbq/comfyui-custom-node-color",
-        "stars": 32,
-        "pushed_at": "2026-12-13",
-        "description": "A modern, GUI-based color picker for ComfyUI nodes. Change any node's background color to any custom value using a visual spectrum, HEX/RGB ",
-        "license": "MIT"
+        "full_name": "sfumato-ai/tela",
+        "url": "https://github.com/sfumato-ai/tela",
+        "stars": 1992,
+        "pushed_at": "2026-12-14",
+        "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decode",
+        "license": "NOASSERTION"
       },
       {
-        "full_name": "ChrisChen667788/wind-comic",
-        "url": "https://github.com/ChrisChen667788/wind-comic",
-        "stars": 840,
-        "pushed_at": "2026-12-13",
-        "description": "Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent vi",
-        "license": "MIT"
+        "full_name": "AbrahamPaulJ/nightmare-mobile",
+        "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
+        "stars": 448,
+        "pushed_at": "2026-12-14",
+        "description": "On-device, ComfyUI-style node graph for image/video/music generation on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU.",
+        "license": "NOASSERTION"
       },
       {
-        "full_name": "3ALLBUY14/ComfyUI-Majordomo",
-        "url": "https://github.com/3ALLBUY14/ComfyUI-Majordomo",
-        "stars": 25,
-        "pushed_at": "2026-12-13",
-        "description": "ComfyUI 节点整理工具：一键对齐、自动排列、统一大小、配色与分组，让工作流一目了然。 Organize your ComfyUI workflows: align, arrange, resize, color, and group nodes.",
-        "license": "MIT"
+        "full_name": "YangShu2103/ComfyUI-Infinite-Canvas",
+        "url": "https://github.com/YangShu2103/ComfyUI-Infinite-Canvas",
+        "stars": 78,
+        "pushed_at": "2026-12-14",
+        "description": "ComfyUI 内置的无限画布：节点即工作流，拖拽即出图。装完就有，不依赖任何第三方应用、服务或命令行工具。",
+        "license": "NOASSERTION"
       },
       {
-        "full_name": "Comfy-Org/ComfyUI",
-        "url": "https://github.com/Comfy-Org/ComfyUI",
-        "stars": 151086,
-        "pushed_at": "2026-12-13",
-        "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the w",
-        "license": "GPL-3.0"
-      },
-      {
-        "full_name": "duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer",
-        "url": "https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer",
-        "stars": 342,
-        "pushed_at": "2026-12-13",
-        "description": "Multimodal MiniMax H3 prompt writer for ComfyUI with local and API providers.",
-        "license": "MIT"
+        "full_name": "AtlasCloudAI/awesome-minimax-h3",
+        "url": "https://github.com/AtlasCloudAI/awesome-minimax-h3",
+        "stars": 28,
+        "pushed_at": "2026-12-14",
+        "description": "Everything built on top of MiniMax H3 — weights, quantizations, LoRAs, ComfyUI nodes, workflows and the tricks people found. H3 only, SFW on",
+        "license": "NOASSERTION"
       }
     ],
     "Rotoscopia, Matting, Depth & Inpainting": [
       {
-        "full_name": "nodemode-dev/formVFX",
-        "url": "https://github.com/nodemode-dev/formVFX",
-        "stars": 12,
-        "pushed_at": "2026-12-13",
-        "description": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly",
+        "full_name": "Code2Collapse/ComfyUI-CustomNodePacks",
+        "url": "https://github.com/Code2Collapse/ComfyUI-CustomNodePacks",
+        "stars": 59,
+        "pushed_at": "2026-12-14",
+        "description": "Experimental nodes! This is a production suite for ComfyUI — SAM2.1/SAM3 segmentation, alpha matting, inpaint crop/stitch, VFX tools (EXR I/",
         "license": "Apache-2.0"
       },
       {
-        "full_name": "azzeddinemaadane3-eng/after-effects-nodemar-motion-design",
-        "url": "https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design",
-        "stars": 173,
-        "pushed_at": "2026-12-12",
-        "description": "Build modular motion design workflows in After Effects with structured node-based composition.",
-        "license": "Ver repo"
+        "full_name": "nodemode-dev/formVFX",
+        "url": "https://github.com/nodemode-dev/formVFX",
+        "stars": 12,
+        "pushed_at": "2026-12-14",
+        "description": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly",
+        "license": "Apache-2.0"
       },
       {
         "full_name": "tupanaelpepe60-png/after-effects-bebamar-motion-design",
         "url": "https://github.com/tupanaelpepe60-png/after-effects-bebamar-motion-design",
         "stars": 106,
-        "pushed_at": "2026-12-12",
+        "pushed_at": "2026-12-14",
         "description": "Animate titles and track footage with After Effects Bebamar Motion Design",
         "license": "Ver repo"
+      },
+      {
+        "full_name": "benoitmarteau/sam3-sam3d-pipeline",
+        "url": "https://github.com/benoitmarteau/sam3-sam3d-pipeline",
+        "stars": 7,
+        "pushed_at": "2026-12-13",
+        "description": "Text-prompted 2D-to-3D mesh extraction pipeline combining Meta SAM3 and SAM3D (GLB/OBJ/PLY viewer, Docker/Apptainer/SLURM), built for clinic",
+        "license": "NOASSERTION"
+      },
+      {
+        "full_name": "azzeddinemaadane3-eng/after-effects-nodemar-motion-design",
+        "url": "https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design",
+        "stars": 173,
+        "pushed_at": "2026-12-13",
+        "description": "Build modular motion design workflows in After Effects with structured node-based composition.",
+        "license": "Ver repo"
+      },
+      {
+        "full_name": "flyaurelien/kinesia",
+        "url": "https://github.com/flyaurelien/kinesia",
+        "stars": 15,
+        "pushed_at": "2026-12-13",
+        "description": "Open-source, multi-person, markerless motion capture and 3D reconstruction from monocular video. SAM 3.1 + SAM 3D Body turned into a video s",
+        "license": "CC0-1.0"
       },
       {
         "full_name": "DomeSanninVanquish/Silhouette-2026",
@@ -870,36 +894,12 @@
         "license": "NOASSERTION"
       },
       {
-        "full_name": "savefimvasil/segsmith",
-        "url": "https://github.com/savefimvasil/segsmith",
-        "stars": 129,
-        "pushed_at": "2026-12-12",
-        "description": "Label thousands of photos locally with text prompts — SAM 3 masks cross-checked by OneFormer, exported to COCO, YOLO and Label Studio; no cl",
-        "license": "MIT"
-      },
-      {
-        "full_name": "memegyanfactory-gif/bhippi-Video-editor",
-        "url": "https://github.com/memegyanfactory-gif/bhippi-Video-editor",
-        "stars": 8,
-        "pushed_at": "2026-12-12",
-        "description": "Local-first AI video editor: Tauri v2 + Rust + React NLE with an AI co-pilot, FFmpeg export, on-device generative media. Windows.",
-        "license": "MIT"
-      },
-      {
-        "full_name": "flyaurelien/kinesia",
-        "url": "https://github.com/flyaurelien/kinesia",
-        "stars": 10,
-        "pushed_at": "2026-12-12",
-        "description": "Open-source, multi-person, markerless motion capture and 3D reconstruction from monocular video. SAM 3.1 + SAM 3D Body turned into a video s",
-        "license": "CC0-1.0"
-      },
-      {
-        "full_name": "grblHAL/SAM3X8E",
-        "url": "https://github.com/grblHAL/SAM3X8E",
-        "stars": 21,
-        "pushed_at": "2026-12-12",
-        "description": "grblHAL driver for Atmel SAM3X8E (Arduino Due)",
-        "license": "NOASSERTION"
+        "full_name": "Zarxrax/Sammie-Roto-2",
+        "url": "https://github.com/Zarxrax/Sammie-Roto-2",
+        "stars": 544,
+        "pushed_at": "2026-12-13",
+        "description": "A GUI for masking/rotoscoping video using AI models",
+        "license": "GPL-3.0"
       }
     ],
     "Capa de Normales, Camera Tracking 3D & Geometría": [
@@ -909,12 +909,28 @@
     ],
     "Color OCIO/ACES, Audio IA, Face VFX & OBS": [
       {
-        "full_name": "anomalyco/isocast",
-        "url": "https://github.com/anomalyco/isocast",
-        "stars": 262,
+        "full_name": "AbrahamPaulJ/nightmare-mobile",
+        "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
+        "stars": 448,
+        "pushed_at": "2026-12-14",
+        "description": "On-device, ComfyUI-style node graph for image/video/music generation on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU.",
+        "license": "NOASSERTION"
+      },
+      {
+        "full_name": "HolmHaensel/omcap",
+        "url": "https://github.com/HolmHaensel/omcap",
+        "stars": 9,
+        "pushed_at": "2026-12-14",
+        "description": "Wi-Fi and USB tethering for the Olympus OM-D E-M1 Mark I (also PEN-F): 30 fps live view, tap to focus, LV super control panel, webcam for OB",
+        "license": "GPL-3.0"
+      },
+      {
+        "full_name": "langswap-app/langswap",
+        "url": "https://github.com/langswap-app/langswap",
+        "stars": 48,
         "pushed_at": "2026-12-13",
-        "description": "Free, open-source OBS alternative for Mac: scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU, CLI and MC",
-        "license": "Apache-2.0"
+        "description": "Self-hosted AI video dubbing with ASR, translation, voice cloning, subtitles, and local GPU inference.",
+        "license": "AGPL-3.0"
       },
       {
         "full_name": "AMG555/VoxForge",
@@ -925,121 +941,121 @@
         "license": "NOASSERTION"
       },
       {
-        "full_name": "diodiogod/TTS-Audio-Suite",
-        "url": "https://github.com/diodiogod/TTS-Audio-Suite",
-        "stars": 1301,
-        "pushed_at": "2026-12-12",
-        "description": "A ComfyUI custom node integration for local multi-engine multi-language Text-to-Speech and Voice Conversion. Supports: RVC, Echo-TTS, Qwen3-",
-        "license": "NOASSERTION"
-      },
-      {
-        "full_name": "retotito/UltrastarCreatorTool",
-        "url": "https://github.com/retotito/UltrastarCreatorTool",
-        "stars": 17,
-        "pushed_at": "2026-12-12",
-        "description": "AI-powered Ultrastar song generator — Upload any song, get a singable Ultrastar TXT. Vocal separation, WhisperX alignment, pitch detection, ",
-        "license": "GPL-3.0"
-      },
-      {
-        "full_name": "HolmHaensel/omcap",
-        "url": "https://github.com/HolmHaensel/omcap",
-        "stars": 9,
-        "pushed_at": "2026-12-12",
-        "description": "Wi-Fi and USB tethering for the Olympus OM-D E-M1 Mark I (also PEN-F): 30 fps live view, tap to focus, LV super control panel, webcam for OB",
-        "license": "GPL-3.0"
-      },
-      {
-        "full_name": "walterfr/UltraStarKaraokeMaker",
-        "url": "https://github.com/walterfr/UltraStarKaraokeMaker",
-        "stars": 31,
-        "pushed_at": "2026-12-12",
-        "description": "Gerador local de karaoke UltraStar por forced alignment: a partir da letra que voce ja tem, sincroniza ao audio (WhisperX + Demucs), extrai ",
+        "full_name": "istefox/obsidian-mcp-connector",
+        "url": "https://github.com/istefox/obsidian-mcp-connector",
+        "stars": 151,
+        "pushed_at": "2026-12-13",
+        "description": "Your Obsidian vault, exposed to Claude, Codex, Cursor and any MCP client. Runs inside Obsidian, on-device semantic search, no cloud round-tr",
         "license": "MIT"
       },
       {
-        "full_name": "VRCPA/VRC-Photo-Atelier",
-        "url": "https://github.com/VRCPA/VRC-Photo-Atelier",
-        "stars": 8,
-        "pushed_at": "2026-12-12",
-        "description": "Open-source desktop photo studio for VRChat photographers: local WebGL linear-light grading, VRCX/VRChat metadata organization, LUT/Unity ex",
-        "license": "GPL-3.0"
+        "full_name": "yatuk/itu-mcp",
+        "url": "https://github.com/yatuk/itu-mcp",
+        "stars": 19,
+        "pushed_at": "2026-12-13",
+        "description": "İTÜ Ninova + OBS’yi Claude, Cursor ve Codex’e bağlayan yerel MCP sunucusu. Ders, ödev, not, transkript ve daha fazlası.",
+        "license": "MIT"
       },
       {
-        "full_name": "The-Bazzar/Subtitle-translation",
-        "url": "https://github.com/The-Bazzar/Subtitle-translation",
-        "stars": 15,
-        "pushed_at": "2026-12-12",
-        "description": "YouTube 视频下载 + WhisperX AI 字幕 + Netflix 时间码美化 + LLM 中英翻译 + 硬压 — 一键流水线直达 burned.mkv  YouTube download + WhisperX ASR + Netflix timecode beaut",
-        "license": "GPL-3.0"
+        "full_name": "cyanheads/obsidian-mcp-server",
+        "url": "https://github.com/cyanheads/obsidian-mcp-server",
+        "stars": 731,
+        "pushed_at": "2026-12-13",
+        "description": "Read, write, search, and surgically edit Obsidian vault notes, tags, and frontmatter via MCP. STDIO or Streamable HTTP.",
+        "license": "Apache-2.0"
+      },
+      {
+        "full_name": "snap-libs/snap_voice",
+        "url": "https://github.com/snap-libs/snap_voice",
+        "stars": 10,
+        "pushed_at": "2026-12-13",
+        "description": "Real-Time Context-Aware Multilingual TTS Frontend & G2P Cloud Service (MeloTTS, Piper-TTS, F5-TTS)",
+        "license": "NOASSERTION"
       }
     ],
     "ArtCraft (Storytold Rust Suite)": [
       {
+        "full_name": "storytold/photocraft",
+        "url": "https://github.com/storytold/photocraft",
+        "stars": 84403,
+        "pushed_at": "2026-12-14",
+        "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+        "license": "Apache-2.0"
+      },
+      {
         "full_name": "storytold/craft-libs",
         "url": "https://github.com/storytold/craft-libs",
-        "stars": 653,
-        "pushed_at": "2026-12-13",
+        "stars": 655,
+        "pushed_at": "2026-12-14",
         "description": "Rust libraries for the Craft Apps",
+        "license": "Apache-2.0"
+      },
+      {
+        "full_name": "storytold/lightcraft",
+        "url": "https://github.com/storytold/lightcraft",
+        "stars": 16975,
+        "pushed_at": "2026-12-14",
+        "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
         "license": "Apache-2.0"
       },
       {
         "full_name": "storytold/filmcraft",
         "url": "https://github.com/storytold/filmcraft",
-        "stars": 19835,
-        "pushed_at": "2026-12-13",
+        "stars": 19880,
+        "pushed_at": "2026-12-14",
         "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
         "license": "Apache-2.0"
       },
       {
-        "full_name": "storytold/artcraft-services",
-        "url": "https://github.com/storytold/artcraft-services",
-        "stars": 1549,
-        "pushed_at": "2026-12-13",
-        "description": "backend, web frontend, etc.",
-        "license": "NOASSERTION"
-      },
-      {
-        "full_name": "storytold/photocraft",
-        "url": "https://github.com/storytold/photocraft",
-        "stars": 84289,
-        "pushed_at": "2026-12-13",
-        "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+        "full_name": "storytold/figcraft",
+        "url": "https://github.com/storytold/figcraft",
+        "stars": 5989,
+        "pushed_at": "2026-12-14",
+        "description": "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust",
         "license": "Apache-2.0"
       },
       {
         "full_name": "storytold/vectorcraft",
         "url": "https://github.com/storytold/vectorcraft",
-        "stars": 12507,
-        "pushed_at": "2026-12-13",
+        "stars": 12531,
+        "pushed_at": "2026-12-14",
         "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
         "license": "Apache-2.0"
       },
       {
-        "full_name": "storytold/loopcraft",
-        "url": "https://github.com/storytold/loopcraft",
-        "stars": 196,
-        "pushed_at": "2026-12-13",
-        "description": "LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust",
+        "full_name": "storytold/texturecraft",
+        "url": "https://github.com/storytold/texturecraft",
+        "stars": 895,
+        "pushed_at": "2026-12-14",
+        "description": "TextureCraft: An open-source, 3D texture painting workflow written from scratch in pure Rust",
         "license": "Apache-2.0"
       },
       {
-        "full_name": "storytold/tokencraft",
-        "url": "https://github.com/storytold/tokencraft",
-        "stars": 31,
-        "pushed_at": "2026-12-13",
-        "description": "",
-        "license": "AGPL-3.0"
-      },
-      {
-        "full_name": "storytold/figcraft",
-        "url": "https://github.com/storytold/figcraft",
-        "stars": 5973,
-        "pushed_at": "2026-12-13",
-        "description": "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust",
+        "full_name": "storytold/soundcraft",
+        "url": "https://github.com/storytold/soundcraft",
+        "stars": 4795,
+        "pushed_at": "2026-12-14",
+        "description": "SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust",
         "license": "Apache-2.0"
       }
     ],
     "Adobe Premiere / After Effects MCP & UXP": [
+      {
+        "full_name": "nodemode-dev/formVFX",
+        "url": "https://github.com/nodemode-dev/formVFX",
+        "stars": 12,
+        "pushed_at": "2026-12-14",
+        "description": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly",
+        "license": "Apache-2.0"
+      },
+      {
+        "full_name": "pouulll/after-effects-mcp-extended",
+        "url": "https://github.com/pouulll/after-effects-mcp-extended",
+        "stars": 3,
+        "pushed_at": "2026-12-13",
+        "description": "MCP server that lets Claude and other AI agents drive Adobe After Effects, plus skills that turn a brief into a finished, sound-designed vid",
+        "license": "MIT"
+      },
       {
         "full_name": "catl24/uxp-plugin-knowledge-graph",
         "url": "https://github.com/catl24/uxp-plugin-knowledge-graph",
@@ -1057,55 +1073,71 @@
         "license": "AGPL-3.0"
       },
       {
-        "full_name": "nodemode-dev/formVFX",
-        "url": "https://github.com/nodemode-dev/formVFX",
-        "stars": 12,
+        "full_name": "CaYatur/PremiereProMCP",
+        "url": "https://github.com/CaYatur/PremiereProMCP",
+        "stars": 9,
         "pushed_at": "2026-12-13",
-        "description": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly",
-        "license": "Apache-2.0"
-      },
-      {
-        "full_name": "zachshallbetter/adobe-mcp",
-        "url": "https://github.com/zachshallbetter/adobe-mcp",
-        "stars": 56,
-        "pushed_at": "2026-12-12",
-        "description": "Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creativ",
+        "description": "UXP-first MCP for Adobe Premiere Pro — AI timeline edits, audio & export via Claude/Cursor. Optional CEP bridge only for editable titles.",
         "license": "MIT"
       },
       {
-        "full_name": "dcc-mcp/adobepy",
-        "url": "https://github.com/dcc-mcp/adobepy",
-        "stars": 3,
-        "pushed_at": "2026-12-12",
-        "description": "Python SDK and Rust broker for Adobe desktop automation through UXP and CEP bridges, connecting AI agent tools and DCC-MCP adapters to Photo",
-        "license": "NOASSERTION"
-      },
-      {
-        "full_name": "pouulll/after-effects-mcp-extended",
-        "url": "https://github.com/pouulll/after-effects-mcp-extended",
-        "stars": 3,
-        "pushed_at": "2026-12-11",
-        "description": "MCP server that lets Claude and other AI agents drive Adobe After Effects, plus skills that turn a brief into a finished, sound-designed vid",
+        "full_name": "leancoderkavy/premiere-pro-mcp",
+        "url": "https://github.com/leancoderkavy/premiere-pro-mcp",
+        "stars": 656,
+        "pushed_at": "2026-12-13",
+        "description": "Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridg",
         "license": "MIT"
       },
       {
-        "full_name": "MakeMyClip/editor",
-        "url": "https://github.com/MakeMyClip/editor",
-        "stars": 103,
-        "pushed_at": "2026-12-11",
-        "description": "Open-source AI video editor for Claude Code and any MCP client. Removes silence and repeated takes, edits by transcript with local whisper.c",
+        "full_name": "JUNKDOGE-JOE/after-effects-mcp",
+        "url": "https://github.com/JUNKDOGE-JOE/after-effects-mcp",
+        "stars": 114,
+        "pushed_at": "2026-12-13",
+        "description": "AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, reco",
         "license": "MIT"
       },
       {
-        "full_name": "Engine-Room-Games/after-effects-mcp",
-        "url": "https://github.com/Engine-Room-Games/after-effects-mcp",
-        "stars": 63,
-        "pushed_at": "2026-12-11",
-        "description": "Control Adobe After Effects with AI — describe the animation you want and it gets built: layers, keyframes, effects, expressions and text, a",
+        "full_name": "ishu86/after-effects-mcp",
+        "url": "https://github.com/ishu86/after-effects-mcp",
+        "stars": 60,
+        "pushed_at": "2026-12-13",
+        "description": "MCP server that enables AI assistants like Claude to automate Adobe After Effects. Features 70+ tools covering compositions, layers, keyfram",
         "license": "MIT"
       }
     ],
     "TouchDesigner MCP, POPs & Real-Time": [
+      {
+        "full_name": "DarienBrito/TDXMorph",
+        "url": "https://github.com/DarienBrito/TDXMorph",
+        "stars": 206,
+        "pushed_at": "2026-12-13",
+        "description": "TDXMorph, a toolbox for enhanced parametric exploration in TouchDesigner",
+        "license": "MIT"
+      },
+      {
+        "full_name": "ismail-bahloul/TouchDesigner-Linux",
+        "url": "https://github.com/ismail-bahloul/TouchDesigner-Linux",
+        "stars": 170,
+        "pushed_at": "2026-12-13",
+        "description": "Run TouchDesigner on Linux : Automated installer, fixes, icons, & more",
+        "license": "MIT"
+      },
+      {
+        "full_name": "ying1459/particle-model-studio",
+        "url": "https://github.com/ying1459/particle-model-studio",
+        "stars": 4,
+        "pushed_at": "2026-12-13",
+        "description": "支持 AI 操控的本地实时 3D 粒子工作室：连续流丝消散、中文节点图谱、动画与输出工作区，支持 CLI/MCP 和 PNG、MOV、MP4 导出。",
+        "license": "MIT"
+      },
+      {
+        "full_name": "tridant-io/owlette",
+        "url": "https://github.com/tridant-io/owlette",
+        "stars": 35,
+        "pushed_at": "2026-12-13",
+        "description": "remote fleet management for venues, shows and museums",
+        "license": "NOASSERTION"
+      },
       {
         "full_name": "dylanroscover/Embody",
         "url": "https://github.com/dylanroscover/Embody",
@@ -1117,7 +1149,7 @@
       {
         "full_name": "l1vmet3s/touchdesigner",
         "url": "https://github.com/l1vmet3s/touchdesigner",
-        "stars": 6,
+        "stars": 7,
         "pushed_at": "2026-12-11",
         "description": "58 free TouchDesigner modules for live visuals. Start with libraryCTRL: one .tox that brings the rest into your project. Instagram: https://",
         "license": "NOASSERTION"
@@ -1133,45 +1165,37 @@
       {
         "full_name": "TouchDesigner/TDMCP",
         "url": "https://github.com/TouchDesigner/TDMCP",
-        "stars": 154,
+        "stars": 155,
         "pushed_at": "2026-12-11",
         "description": "MCP server for controlling TouchDesigner from AI coding agents",
-        "license": "NOASSERTION"
-      },
-      {
-        "full_name": "lumencanvas/latch",
-        "url": "https://github.com/lumencanvas/latch",
-        "stars": 9,
-        "pushed_at": "2026-12-13",
-        "description": "LATCH is an open-source visual flow/node programming environment that combines the best of TouchDesigner, PureData, Max/MSP, and Node-RED. B",
-        "license": "MIT"
-      },
-      {
-        "full_name": "cacheflowe/td-native-inference",
-        "url": "https://github.com/cacheflowe/td-native-inference",
-        "stars": 7,
-        "pushed_at": "2026-12-10",
-        "description": "Custom TouchDesigner c++ nodes for running ONNX & MediaPipe models... fast!",
-        "license": "Apache-2.0"
-      },
-      {
-        "full_name": "alexanderalber/penumbra",
-        "url": "https://github.com/alexanderalber/penumbra",
-        "stars": 24,
-        "pushed_at": "2026-12-10",
-        "description": "Open-source TouchDesigner alternative in Rust: node-based live visuals, projection mapping onto real objects, camera and blob tracking, soun",
-        "license": "Apache-2.0"
-      },
-      {
-        "full_name": "TouchDesigner/TDMCPSkills",
-        "url": "https://github.com/TouchDesigner/TDMCPSkills",
-        "stars": 64,
-        "pushed_at": "2026-12-10",
-        "description": "TD Skills for MCPs",
         "license": "NOASSERTION"
       }
     ],
     "Blender, DaVinci Resolve, VFX & Open-Source Video": [
+      {
+        "full_name": "willturner-maker/resolve-ai-workflow",
+        "url": "https://github.com/willturner-maker/resolve-ai-workflow",
+        "stars": 38,
+        "pushed_at": "2026-12-14",
+        "description": "DaVinci Resolve Studio + local AI workstation: installer, start/stop launchers, three MCP servers, headless Blender title pipeline",
+        "license": "MIT"
+      },
+      {
+        "full_name": "samuelgursky/davinci-resolve-mcp",
+        "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+        "stars": 4758,
+        "pushed_at": "2026-12-14",
+        "description": "MCP server integration for DaVinci Resolve Studio",
+        "license": "MIT"
+      },
+      {
+        "full_name": "EL4CTEO/rust-blender-mcp",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+        "stars": 1417,
+        "pushed_at": "2026-12-14",
+        "description": "Blender MCP, in Rust. 20x faster tool calls.",
+        "license": "Apache-2.0"
+      },
       {
         "full_name": "MirHamzaHasan/draco-blender-mcp",
         "url": "https://github.com/MirHamzaHasan/draco-blender-mcp",
@@ -1181,108 +1205,52 @@
         "license": "MIT"
       },
       {
-        "full_name": "samuelgursky/davinci-resolve-mcp",
-        "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-        "stars": 4737,
+        "full_name": "djeada/blender-mcp-server",
+        "url": "https://github.com/djeada/blender-mcp-server",
+        "stars": 42,
         "pushed_at": "2026-12-13",
-        "description": "MCP server integration for DaVinci Resolve Studio",
-        "license": "MIT"
-      },
-      {
-        "full_name": "willturner-maker/resolve-ai-workflow",
-        "url": "https://github.com/willturner-maker/resolve-ai-workflow",
-        "stars": 38,
-        "pushed_at": "2026-12-13",
-        "description": "DaVinci Resolve Studio + local AI workstation: installer, start/stop launchers, three MCP servers, headless Blender title pipeline",
+        "description": "Control Blender from AI assistants like Claude Desktop using the Model Context Protocol (MCP).  22 tools across 6 namespaces — create object",
         "license": "MIT"
       },
       {
         "full_name": "emircbngl/davinci-resolve-mcp-free",
         "url": "https://github.com/emircbngl/davinci-resolve-mcp-free",
-        "stars": 37,
+        "stars": 40,
         "pushed_at": "2026-12-13",
         "description": "Claude MCP server that runs inside DaVinci Resolve Free — the no-cost edition that doesn't have the Studio Python scripting API. FCPXML expo",
         "license": "MIT"
       },
       {
-        "full_name": "nirholas/blender-mcp",
-        "url": "https://github.com/nirholas/blender-mcp",
-        "stars": 6,
-        "pushed_at": "2026-12-12",
-        "description": "Headless Blender MCP server: inspect, convert, optimize, render and script 3D files, or generate a model from text.",
+        "full_name": "waterblower/opencut",
+        "url": "https://github.com/waterblower/opencut",
+        "stars": 63,
+        "pushed_at": "2026-12-13",
+        "description": "An Open Source Video Editor that is real",
+        "license": "Ver repo"
+      },
+      {
+        "full_name": "ReSerendipity/SeedVR2-Turbo",
+        "url": "https://github.com/ReSerendipity/SeedVR2-Turbo",
+        "stars": 22,
+        "pushed_at": "2026-12-13",
+        "description": "基于 SeedVR2 的本地视频与图像超分工具，提供 Web 界面和桌面交互，无需 ComfyUI。 | A local video and image super-resolution tool based on SeedVR2, with a web UI and deskt",
         "license": "Apache-2.0"
-      },
-      {
-        "full_name": "djeada/blender-mcp-server",
-        "url": "https://github.com/djeada/blender-mcp-server",
-        "stars": 42,
-        "pushed_at": "2026-12-12",
-        "description": "Control Blender from AI assistants like Claude Desktop using the Model Context Protocol (MCP).  22 tools across 6 namespaces — create object",
-        "license": "MIT"
-      },
-      {
-        "full_name": "pwillia7/sorant",
-        "url": "https://github.com/pwillia7/sorant",
-        "stars": 47,
-        "pushed_at": "2026-12-12",
-        "description": "Web front end for making video, music and pictures on your own ComfyUI — MiniMax H3, H3 Image, Music 3 and SeedVR2 upscaling. Deploys to Ver",
-        "license": "MIT"
-      },
-      {
-        "full_name": "DMontgomery40/bambu-printer-mcp",
-        "url": "https://github.com/DMontgomery40/bambu-printer-mcp",
-        "stars": 438,
-        "pushed_at": "2026-12-12",
-        "description": "MCP server for Bambu Lab 3D printers — STL manipulation, BambuStudio  or FULU/orca slicing, Blender MCP integration, and direct printer cont",
-        "license": "GPL-2.0"
       }
     ],
     "Animaciones JS, WebGL & Video-as-Code": [
       {
-        "full_name": "subclip-app/community-video-editing-skills",
-        "url": "https://github.com/subclip-app/community-video-editing-skills",
-        "stars": 74,
-        "pushed_at": "2026-12-13",
-        "description": "The largest free directory of video editing skills for AI agents: Claude Code, Codex, Cursor and Subclip. Looping previews, one command inst",
-        "license": "MIT"
-      },
-      {
-        "full_name": "paipiange/gongzuotai",
-        "url": "https://github.com/paipiange/gongzuotai",
-        "stars": 217,
-        "pushed_at": "2026-12-13",
-        "description": "面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号/小红书/知乎/头条多平台文案、配图、视频与 Q 版情侣漫画，一键选题到发布。",
-        "license": "MIT"
-      },
-      {
         "full_name": "kjagsadvisors/keeran.ai",
         "url": "https://github.com/kjagsadvisors/keeran.ai",
-        "stars": 77,
-        "pushed_at": "2026-12-13",
+        "stars": 80,
+        "pushed_at": "2026-12-14",
         "description": "Free Claude Code skills by Keeran (Keeran Jagadesan, @keeran.ai) that make finished assets: video sales letters, lead magnets, reels and lau",
         "license": "MIT"
       },
       {
-        "full_name": "Vancci-sloth/Sloth",
-        "url": "https://github.com/Vancci-sloth/Sloth",
-        "stars": 55,
-        "pushed_at": "2026-12-13",
-        "description": "App gratis para hacer videos con IA para TikTok, Reels, Shorts y YouTube: le das un tema y tu IA (Claude, ChatGPT, Gemini, OpenCode y más) i",
-        "license": "MIT"
-      },
-      {
-        "full_name": "zhuyansen/awesome-claude-video-skills",
-        "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
-        "stars": 3788,
-        "pushed_at": "2026-12-12",
-        "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. Eng",
-        "license": "NOASSERTION"
-      },
-      {
         "full_name": "Leonxlnx/cinetic",
         "url": "https://github.com/Leonxlnx/cinetic",
-        "stars": 1829,
-        "pushed_at": "2026-12-13",
+        "stars": 1848,
+        "pushed_at": "2026-12-14",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "license": "MIT"
       },
@@ -1290,17 +1258,49 @@
         "full_name": "threlte/threlte",
         "url": "https://github.com/threlte/threlte",
         "stars": 3377,
-        "pushed_at": "2026-12-12",
+        "pushed_at": "2026-12-14",
         "description": "3D framework for Svelte",
         "license": "MIT"
       },
       {
-        "full_name": "0xS4N4TG/kinetograph",
-        "url": "https://github.com/0xS4N4TG/kinetograph",
-        "stars": 578,
-        "pushed_at": "2026-12-12",
-        "description": "A blazingly fast programmatic video engine, made for agents.",
-        "license": "Apache-2.0"
+        "full_name": "zhuyansen/awesome-claude-video-skills",
+        "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+        "stars": 3824,
+        "pushed_at": "2026-12-13",
+        "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. Eng",
+        "license": "NOASSERTION"
+      },
+      {
+        "full_name": "ChenYilong/CYLTabBarController",
+        "url": "https://github.com/ChenYilong/CYLTabBarController",
+        "stars": 7084,
+        "pushed_at": "2026-12-14",
+        "description": "[EN]It is an iOS UI module library for adding animation to iOS tabbar items and icons with Lottie, Liquid Glass and adding a bigger center U",
+        "license": "MIT"
+      },
+      {
+        "full_name": "ronkenx9/motion-library-skill",
+        "url": "https://github.com/ronkenx9/motion-library-skill",
+        "stars": 76,
+        "pushed_at": "2026-12-13",
+        "description": "An agent skill for Claude Code and Codex: study great motion design, then invent original work instead of copying references.",
+        "license": "MIT"
+      },
+      {
+        "full_name": "Sportinger/MasterSelects",
+        "url": "https://github.com/Sportinger/MasterSelects",
+        "stars": 467,
+        "pushed_at": "2026-12-13",
+        "description": "A browser-based media editor and agent-friendly foundation for creative tools. AGPL-3.0-only.",
+        "license": "AGPL-3.0"
+      },
+      {
+        "full_name": "Vancci-sloth/Sloth",
+        "url": "https://github.com/Vancci-sloth/Sloth",
+        "stars": 55,
+        "pushed_at": "2026-12-14",
+        "description": "App gratis para hacer videos con IA para TikTok, Reels, Shorts y YouTube: le das un tema y tu IA (Claude, ChatGPT, Gemini, OpenCode y más) i",
+        "license": "MIT"
       }
     ]
   },
@@ -1310,37 +1310,37 @@
         "id": "Relic-Studios/DWD-UltraFrame",
         "url": "https://huggingface.co/Relic-Studios/DWD-UltraFrame",
         "downloads": 0,
-        "likes": 70
+        "likes": 76
       },
       {
         "id": "Efficient-Large-Model/SANA-Video_2.5",
         "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
         "downloads": 0,
-        "likes": 54
+        "likes": 57
       },
       {
         "id": "Wan-AI/Wan2.2-TI2V-5B",
         "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
-        "downloads": 21179,
-        "likes": 1164
+        "downloads": 21298,
+        "likes": 1177
       },
       {
         "id": "IFM/FastPAN2",
         "url": "https://huggingface.co/IFM/FastPAN2",
-        "downloads": 55,
+        "downloads": 63,
         "likes": 19
       },
       {
         "id": "Roblox/mpeg-diffusion",
         "url": "https://huggingface.co/Roblox/mpeg-diffusion",
         "downloads": 0,
-        "likes": 20
+        "likes": 21
       },
       {
         "id": "nvidia/MiniMax-H3-NVFP4",
         "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
         "downloads": 1,
-        "likes": 29
+        "likes": 30
       }
     ],
     "Image-to-Video": [
@@ -1348,75 +1348,75 @@
         "id": "GensPI/Vidu-S3",
         "url": "https://huggingface.co/GensPI/Vidu-S3",
         "downloads": 0,
-        "likes": 608
+        "likes": 669
       },
       {
         "id": "Lightricks/LTX-2.5",
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
-        "downloads": 3191351,
-        "likes": 15359
+        "downloads": 3179986,
+        "likes": 15494
+      },
+      {
+        "id": "CCP6/DopeRef",
+        "url": "https://huggingface.co/CCP6/DopeRef",
+        "downloads": 10713,
+        "likes": 39
       },
       {
         "id": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
         "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
         "downloads": 0,
-        "likes": 258
-      },
-      {
-        "id": "CCP6/DopeRef",
-        "url": "https://huggingface.co/CCP6/DopeRef",
-        "downloads": 5515,
-        "likes": 30
+        "likes": 261
       },
       {
         "id": "WarmBloodAban/Minimax-h3_Singularity",
         "url": "https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity",
-        "downloads": 1122940,
-        "likes": 996
+        "downloads": 1109871,
+        "likes": 998
       },
       {
         "id": "sfumato-ai/MiniMax-H3-INT4",
         "url": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4",
-        "downloads": 1097958,
-        "likes": 37
+        "downloads": 1214311,
+        "likes": 38
       }
     ],
     "Video Classification / Segmentation / Depth": [
       {
-        "id": "apple/DepthPro2",
-        "url": "https://huggingface.co/apple/DepthPro2",
-        "downloads": 0,
-        "likes": 691
-      },
-      {
         "id": "microsoft/moge-3-vitg",
         "url": "https://huggingface.co/microsoft/moge-3-vitg",
         "downloads": 0,
-        "likes": 10
+        "likes": 11
+      },
+      {
+        "id": "apple/DepthPro2",
+        "url": "https://huggingface.co/apple/DepthPro2",
+        "downloads": 0,
+        "likes": 692
+      },
+      {
+        "id": "Takenoko12345678/i-See-through",
+        "url": "https://huggingface.co/Takenoko12345678/i-See-through",
+        "downloads": 0,
+        "likes": 5
       },
       {
         "id": "depth-anything/Depth-Anything-V2-Small-hf",
         "url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
-        "downloads": 1375988,
+        "downloads": 1400639,
         "likes": 71
       },
       {
         "id": "facebook/dinov3-vitl16-chmv2-dpt-head",
         "url": "https://huggingface.co/facebook/dinov3-vitl16-chmv2-dpt-head",
-        "downloads": 886,
-        "likes": 40
+        "downloads": 860,
+        "likes": 41
       },
       {
-        "id": "apple/DepthPro2-H",
-        "url": "https://huggingface.co/apple/DepthPro2-H",
-        "downloads": 5680,
-        "likes": 43
-      },
-      {
-        "id": "apple/DepthPro",
-        "url": "https://huggingface.co/apple/DepthPro",
-        "downloads": 8897,
-        "likes": 572
+        "id": "microsoft/moge-3-vitl",
+        "url": "https://huggingface.co/microsoft/moge-3-vitl",
+        "downloads": 0,
+        "likes": 3
       }
     ]
   }
